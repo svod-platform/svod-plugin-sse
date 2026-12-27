@@ -5,7 +5,6 @@ edition = "2024"
 description = "Authenticated server-sent events for SVOD applications."
 license = "Apache-2.0"
 repository = "https://github.com/svod-platform/svod-plugin-sse"
-publish = false
 
 [lints.clippy]
 unwrap_used = "deny"
